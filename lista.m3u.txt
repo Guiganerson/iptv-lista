@@ -1,0 +1,53 @@
+#EXTM3U
+
+# ===== 📺 TV ABERTA =====
+#EXTINF:-1 group-title="📺 TV Aberta",Globo (SP)
+https://iptv-org.github.io/iptv/streams/br/globo-sp.m3u8
+
+#EXTINF:-1 group-title="📺 TV Aberta",SBT
+https://iptv-org.github.io/iptv/streams/br/sbt.m3u8
+
+#EXTINF:-1 group-title="📺 TV Aberta",Record
+https://iptv-org.github.io/iptv/streams/br/record.m3u8
+
+#EXTINF:-1 group-title="📺 TV Aberta",Band
+https://iptv-org.github.io/iptv/streams/br/band.m3u8
+
+#EXTINF:-1 group-title="📺 TV Aberta",RedeTV!
+https://iptv-org.github.io/iptv/streams/br/redetv.m3u8
+
+
+# ===== 📰 NOTÍCIAS =====
+#EXTINF:-1 group-title="📰 Notícias",CNN Brasil
+https://iptv-org.github.io/iptv/streams/br/cnnbrasil.m3u8
+
+#EXTINF:-1 group-title="📰 Notícias",Record News
+https://iptv-org.github.io/iptv/streams/br/recordnews.m3u8
+
+
+# ===== 👶 INFANTIL =====
+#EXTINF:-1 group-title="👶 Infantil",TV Cultura
+https://iptv-org.github.io/iptv/streams/br/tvcultura.m3u8
+
+#EXTINF:-1 group-title="👶 Infantil",TV Escola
+https://iptv-org.github.io/iptv/streams/br/tvescola.m3u8
+
+
+# ===== 📚 EDUCATIVO =====
+#EXTINF:-1 group-title="📚 Educativo",Canal Futura
+https://iptv-org.github.io/iptv/streams/br/futura.m3u8
+
+
+# ===== 🎬 FILMES (CANAIS) =====
+#EXTINF:-1 group-title="🎬 Filmes (Canais)",Pluto TV Filmes
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f1212ad1727cc0007a6b5b7/master.m3u8
+
+
+# ===== 📺 SÉRIES (CANAIS) =====
+#EXTINF:-1 group-title="📺 Séries (Canais)",Pluto TV Séries
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f1215b1b5c3c40007a6b71f/master.m3u8
+
+
+# ===== 🔥 ANIMES =====
+#EXTINF:-1 group-title="🔥 Animes",Pluto TV Anime
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/60fb2f47c2440500071d0c8c/master.m3u8
