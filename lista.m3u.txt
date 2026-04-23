@@ -1,40 +1,117 @@
 #EXTM3U
 
-# ===== 📺 TV ABERTA =====
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2f/TV_Globo_logo_2021.svg" group-title="📺 TV Aberta",Globo
-https://iptv-org.github.io/iptv/streams/br/globo-sp.m3u8
+# =========================
+# 📺 CANAIS
+# =========================
+#EXTINF:-1 group-title="🇧🇷 Brasil",Canais Brasil
+https://iptv-org.github.io/iptv/countries/br.m3u
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1b/SBT_logo_2013.svg" group-title="📺 TV Aberta",SBT
-https://iptv-org.github.io/iptv/streams/br/sbt.m3u8
+#EXTINF:-1 group-title="⚽ Esportes",Esportes
+https://iptv-org.github.io/iptv/categories/sports.m3u
 
-
-# ===== 🎬 FILMES =====
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg" group-title="🎬 Filmes",Velozes e Furiosos 10 (2023)
-http://SEU-LINK/filme1.mp4
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/q719jXXEzOoYaps6babgKnONONX.jpg" group-title="🎬 Filmes",John Wick 4 (2023)
-http://SEU-LINK/filme2.mp4
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg" group-title="🎬 Filmes",Homem-Aranha: Sem Volta Para Casa (2021)
-http://SEU-LINK/filme3.mp4
+#EXTINF:-1 group-title="👶 Infantil",Infantil
+https://iptv-org.github.io/iptv/categories/kids.m3u
 
 
-# ===== 📺 SÉRIES =====
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/ggFHVNu6YYI5L9pCfOacjizRGt.jpg" group-title="📺 Séries",Breaking Bad - S01E01
+# =========================
+# ⭐ TOP 10
+# =========================
+#EXTINF:-1 group-title="⭐ Top 10",John Wick 4 (2023)
+http://SEU-LINK/jw4.mp4
+#EXTINF:-1 group-title="⭐ Top 10",Vingadores: Ultimato (2019)
+http://SEU-LINK/endgame.mp4
+#EXTINF:-1 group-title="⭐ Top 10",Batman (2022)
+http://SEU-LINK/batman.mp4
+#EXTINF:-1 group-title="⭐ Top 10",Interestelar (2014)
+http://SEU-LINK/interstellar.mp4
+#EXTINF:-1 group-title="⭐ Top 10",Coringa (2019)
+http://SEU-LINK/joker.mp4
+
+
+# =========================
+# 🆕 LANÇAMENTOS
+# =========================
+#EXTINF:-1 group-title="🆕 Lançamentos",Duna 2 (2024)
+http://SEU-LINK/duna2.mp4
+#EXTINF:-1 group-title="🆕 Lançamentos",Avatar 2 (2022)
+http://SEU-LINK/avatar2.mp4
+#EXTINF:-1 group-title="🆕 Lançamentos",Oppenheimer (2023)
+http://SEU-LINK/oppenheimer.mp4
+
+
+# =========================
+# 🎬 AÇÃO (GRANDE)
+# =========================
+#EXTINF:-1 group-title="🎬 Ação",John Wick (2014)
+http://SEU-LINK/jw1.mp4
+#EXTINF:-1 group-title="🎬 Ação",John Wick 2
+http://SEU-LINK/jw2.mp4
+#EXTINF:-1 group-title="🎬 Ação",John Wick 3
+http://SEU-LINK/jw3.mp4
+#EXTINF:-1 group-title="🎬 Ação",Mad Max (2015)
+http://SEU-LINK/madmax.mp4
+#EXTINF:-1 group-title="🎬 Ação",Missão Impossível
+http://SEU-LINK/mi.mp4
+#EXTINF:-1 group-title="🎬 Ação",Velozes e Furiosos 1
+http://SEU-LINK/ff1.mp4
+#EXTINF:-1 group-title="🎬 Ação",Velozes e Furiosos 2
+http://SEU-LINK/ff2.mp4
+
+
+# =========================
+# 😂 COMÉDIA
+# =========================
+#EXTINF:-1 group-title="😂 Comédia",As Branquelas
+http://SEU-LINK/branquelas.mp4
+#EXTINF:-1 group-title="😂 Comédia",Gente Grande
+http://SEU-LINK/gentegrande.mp4
+#EXTINF:-1 group-title="😂 Comédia",Se Beber Não Case
+http://SEU-LINK/hangover.mp4
+#EXTINF:-1 group-title="😂 Comédia",Todo Mundo em Pânico
+http://SEU-LINK/panico.mp4
+
+
+# =========================
+# 😱 TERROR
+# =========================
+#EXTINF:-1 group-title="😱 Terror",Invocação do Mal
+http://SEU-LINK/conjuring.mp4
+#EXTINF:-1 group-title="😱 Terror",It
+http://SEU-LINK/it.mp4
+#EXTINF:-1 group-title="😱 Terror",Anabelle
+http://SEU-LINK/anabelle.mp4
+#EXTINF:-1 group-title="😱 Terror",Corra
+http://SEU-LINK/getout.mp4
+
+
+# =========================
+# 📺 SÉRIES (MAIOR)
+# =========================
+#EXTINF:-1 group-title="📺 Séries",Breaking Bad S01E01
 http://SEU-LINK/bb1.mp4
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/ggFHVNu6YYI5L9pCfOacjizRGt.jpg" group-title="📺 Séries",Breaking Bad - S01E02
+#EXTINF:-1 group-title="📺 Séries",Breaking Bad S01E02
 http://SEU-LINK/bb2.mp4
+#EXTINF:-1 group-title="📺 Séries",Stranger Things S01E01
+http://SEU-LINK/st1.mp4
+#EXTINF:-1 group-title="📺 Séries",The Witcher S01E01
+http://SEU-LINK/witcher1.mp4
 
 
-# ===== 🔥 ANIMES =====
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/vauCEnR7CiyBDzRCeElKkCaXIYu.jpg" group-title="🔥 Animes",Naruto - S01E01
+# =========================
+# 🔥 ANIMES
+# =========================
+#EXTINF:-1 group-title="🔥 Animes",Naruto S01E01
 http://SEU-LINK/naruto1.mp4
+#EXTINF:-1 group-title="🔥 Animes",Dragon Ball Z
+http://SEU-LINK/dbz.mp4
+#EXTINF:-1 group-title="🔥 Animes",Attack on Titan
+http://SEU-LINK/aot.mp4
+#EXTINF:-1 group-title="🔥 Animes",Demon Slayer
+http://SEU-LINK/ds.mp4
 
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/8l6m0Xb0G9fK6lO6g6t0z2b4ZfH.jpg" group-title="🔥 Animes",Attack on Titan - S01E01
-http://SEU-LINK/aot1.mp4
 
-
-# ===== 👶 INFANTIL =====
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5f/TV_Cultura_logo_2013.svg" group-title="👶 Infantil",TV Cultura
-https://iptv-org.github.io/iptv/streams/br/tvcultura.m3u8
+# =========================
+# ▶️ CONTINUE ASSISTINDO
+# =========================
+#EXTINF:-1 group-title="▶️ Continue Assistindo",Seu episódio atual
+http://SEU-LINK/continue.mp4
